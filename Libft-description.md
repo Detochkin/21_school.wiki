@@ -26,7 +26,7 @@
 22. calloc
 23. strdup
 
-
+## Part 2 - Additional functions
 Function name: ft_substr
 Prototype: char *ft_substr(char const *s, unsigned int start,
 size_t len);
