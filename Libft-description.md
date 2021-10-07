@@ -1,30 +1,30 @@
 <h2>Basic functions:</h2>
 
-*isalpha
-*isdigit
-*isalnum
-*isascii
-*isprint
-*strlen
-*memset
-* • bzero
-* • memcpy
-* • memmove
-* • strlcpy
-* • strlcat
-* • toupper
-* • tolower
-* • strchr
-* • strrchr
-* • strncmp
-* • memchr
-* • memcmp
-* • strnstr
-* • atoi
+1. isalpha
+1. isdigit
+1. isalnum
+1. isascii
+1. isprint
+1. strlen
+1. memset
+1. bzero
+1. memcpy
+1. memmove
+1. strlcpy
+1. strlcat
+1. toupper
+1. tolower
+1. strchr
+1. strrchr
+1. strncmp
+1. memchr
+1. memcmp
+1. strnstr
+1. atoi
 
-Using malloc:
-• calloc
-• strdup
+### Using malloc:
+22. calloc
+23. strdup
 
 
 Function name: ft_substr
