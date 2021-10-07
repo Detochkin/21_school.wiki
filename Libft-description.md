@@ -41,12 +41,12 @@
 
 ## Bonus part
 
-ft_lstnew
-ft_lstadd_front
-ft_lstsize
-ft_lstlast
-ft_lstadd_back
-ft_lstdelone
-ft_lstclear
-ft_lstiter
-ft_lstmap
+1. ft_lstnew
+1. ft_lstadd_front
+1. ft_lstsize
+1. ft_lstlast
+1. ft_lstadd_back
+1. ft_lstdelone
+1. ft_lstclear
+1. ft_lstiter
+1. ft_lstmap
