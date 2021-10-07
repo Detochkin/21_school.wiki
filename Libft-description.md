@@ -27,21 +27,16 @@
 23. strdup
 
 ## Part 2 - Additional functions
-Function name: ft_substr
-Prototype: char *ft_substr(char const *s, unsigned int start,
-size_t len);
-Turn in files -
-Parameters:
-#1. The string from which to create the substring.
-#2. The start index of the substring in the string ’s’.
-#3. The maximum length of the substring.
+1. ft_substr
+1. ft_strjoin
+1. ft_strtrim
+1. ft_split
+1. ft_itoa
+1. ft_strmapi
+1. ft_striteri
+1. ft_putchar_fd
+1. ft_putstr_fd
+1. ft_putendl_fd
+1. ft_putnbr_fd
 
-Return value The substring. NULL if the allocation fails.
-
-External functs. malloc
-
-Description Allocates (with malloc(3)) and returns a substring
-from the string ’s’. The substring begins at index ’start’ and is of
-maximum size ’len’.
-
-
+## Bonus part
