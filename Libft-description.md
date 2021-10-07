@@ -1,7 +1,15 @@
 <h2>Basic functions:</h2>
 
-1. isalpha
-1. isdigit
+<details>
+  <summary>1. isalpha</summary>
+
+Hints: 
+</details>
+<details>
+  <summary>2. isdigit</summary>
+
+Hints: 
+</details>
 1. isalnum
 1. isascii
 1. isprint
